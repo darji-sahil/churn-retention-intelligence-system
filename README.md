@@ -50,7 +50,7 @@ Customer churn leads to revenue loss. This project aims to identify at-risk cust
 
 The complete data analysis, feature engineering, and model training process is available here:
 
-👉 notebooks/churn_analysis.ipynb
+👉 [Click here to explore the full notebook](./notebooks/churn_analysis.ipynb)
 
 ---
 
