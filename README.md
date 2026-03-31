@@ -1,48 +1,29 @@
-# 🤖 AI-Powered Customer Retention Intelligence System
+# 🚀 AI-Powered Customer Retention Intelligence System
 
-An end-to-end machine learning application to predict customer churn and provide actionable business insights.
-
----
-
-## 🚀 Features
-
-- Predict customer churn probability
-- Risk classification (Low / Medium / High)
-- Business insights for retention strategies
-- Key risk driver identification
-- What-if analysis for decision making
-- Interactive Streamlit dashboard
+Predict customer churn and understand key drivers behind customer behavior using machine learning.
 
 ---
 
-## 📸 Screenshots
+## 🌐 Live Demo
 
-### Dashboard Interface
-![Dashboard](screenshots/dashboard.png)
-
-### High Risk Prediction
-![High Risk](screenshots/high_risk_prediction.png)
-
-### Medium Risk Prediction
-![Medium Risk](screenshots/medium_risk_prediction.png)
-
-### Low Risk Prediction
-![Low Risk](screenshots/low_risk_prediction.png)
+👉 https://churn-retention-system.streamlit.app
 
 ---
 
 ## 📊 Problem Statement
 
-Customer churn leads to revenue loss. This project aims to identify at-risk customers and provide insights to improve retention.
+Customer churn is a major challenge for subscription-based businesses. Identifying customers who are likely to leave helps companies take proactive retention measures.
 
 ---
 
 ## 🧠 Approach
 
-- Performed EDA to identify key churn patterns
-- Engineered features to improve model performance
-- Trained multiple models and optimized for recall
-- Built an interactive dashboard for real-time prediction
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature engineering
+- Handling imbalanced dataset
+- Model training and evaluation
+- Model explainability using SHAP
 
 ---
 
@@ -56,13 +37,58 @@ The complete data analysis, feature engineering, and model training process is a
 
 ## ⚙️ Model Performance
 
-- ROC-AUC: ~0.83
-- Recall improved from ~48% to ~80%
-- Focused on minimizing false negatives
+- Logistic Regression used as baseline model
+- Random Forest and XGBoost explored
+- Improved recall for churn prediction using class balancing
+- ROC-AUC used as evaluation metric
 
 ---
 
-## 🌐 How to Run
+## 💡 Key Insights
+
+- Customers with month-to-month contracts are more likely to churn
+- Low tenure customers have higher churn risk
+- Higher monthly charges correlate with increased churn
+- Lack of services like tech support and online security increases churn
+
+---
+
+## 🌐 Dashboard Features
+
+- Predict churn probability
+- Risk classification (Low / Medium / High)
+- Business insights generation
+- What-if analysis for decision support
+
+---
+
+## 📸 Screenshots
+
+### 🔹 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 🔹 High Risk Prediction
+![High Risk](screenshots/high_risk_prediction.png)
+
+### 🔹 Medium Risk Prediction
+![Medium Risk](screenshots/medium_risk_prediction.png)
+
+### 🔹 Low Risk Prediction
+![Low Risk](screenshots/low_risk_prediction.png)
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Pandas, NumPy
+- Scikit-learn
+- Streamlit
+- SHAP
+
+---
+
+## 🚀 How to Run Locally
 
 ```bash
 pip install -r requirements.txt
