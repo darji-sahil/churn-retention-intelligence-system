@@ -46,6 +46,14 @@ Customer churn leads to revenue loss. This project aims to identify at-risk cust
 
 ---
 
+## 📓 Notebook (Full Analysis)
+
+The complete data analysis, feature engineering, and model training process is available here:
+
+👉 notebooks/churn_analysis.ipynb
+
+---
+
 ## ⚙️ Model Performance
 
 - ROC-AUC: ~0.83
